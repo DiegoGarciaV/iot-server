@@ -1,7 +1,6 @@
 services:
   frontend:
     image: httpd:2.4
-    container_name: frontend
     restart: unless-stopped
 
     volumes:
